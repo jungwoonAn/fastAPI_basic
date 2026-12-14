@@ -55,5 +55,4 @@ uvicorn main:app --reload
 
 ## 참고
 - 실행 결과는 Python 3.13, FastAPI 0.168, Pydantic 2.14 (Linux) 에서 확인했다.
-- `static/images` 의 그림은 글자만 있는 연습용이다.
 - exam18 의 파일 저장 코드는 학습용이다. 실제 서비스에 쓰려면 10교시의 주의 사항을 적용한다.
