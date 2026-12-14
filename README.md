@@ -3,27 +3,19 @@
 파이썬 입문자를 위한 FastAPI 학습 교안과 예제 코드다. 예제를 순서대로 실행하면서 요청을 받고, 검증하고, 응답하는 방법을 익힌다.
 
 - 교안 PDF: [docs/fastAPI_basic_학습교안.pdf](docs/fastAPI_basic_학습교안.pdf)
-- 과정 소개: [docs/intro.md](docs/intro.md)
 
 ## 폴더 구성
 
 ```
-fastAPI_basic
+fastapi_edu
 ├─ README.md
 ├─ docs
-│  ├─ intro.md                  과정 소개(PDF 첫 장)
-│  ├─ theory/                   이론편
-│  ├─ lessons/                  1~10교시, 부록, 연습문제 정답
-│  ├─ images/                   교안에 넣는 화면
-│  ├─ 원본대비_수정사항.md      강사용(PDF 에 포함하지 않음)
-│  └─ fastAPI_basic_학습교안.pdf
-├─ fastapi_edu                  예제 코드
-│  ├─ main.py, exam1.py ~ exam18.py
-│  ├─ templates/
-│  ├─ static/
-│  └─ requirements.txt
-└─ tools
-   └─ build_pdf.py              PDF 빌더
+│  ├─ fastAPI_basic_학습교안.pdf
+│  └─ fastapi_edu.zip
+├─ main.py, exam1.py ~ exam18.py        예제 코드
+├─ templates/
+├─ static/
+└─ requirements.txt
 ```
 
 ## 예제 실행
